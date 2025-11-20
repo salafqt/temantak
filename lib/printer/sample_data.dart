@@ -1,0 +1,17 @@
+const Map<String, dynamic> sampleJson = {
+  "companyName": "Teman Pusri",
+  "date": "2025-12-12",
+  "time": "19:30",
+  "code": "abc123xyz",
+  "warehouse": "wh-001",
+  "type": "STO",
+  "product": "Product X",
+  "tonase": "1000 kg",
+  "priority": "High",
+  "expeditor_distributor": "Vendor A",
+  "vehicle_no_reg": "P 1234 AB",
+  "driver_name": "Joko Tingkir",
+  "identity_type": "KTP",
+  "identity_number": "1234567890",
+  "qr": "abc123xyz",
+};
